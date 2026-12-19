@@ -1,8 +1,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=F8C8DC&height=110&section=header)
 
-<h3 align="center">⋆｡‧˚ʚ ♡ ɞ˚‧｡⋆</h3>
 
-<h1 align="center">Heyy, I'm Priyanka Neupaney! 🎀</h1>
+<h1 align="center">Heyy, I'm Priyanka Neupaney!</h1>
 
 <h3 align="center">Data Analytics • Economics • Business Strategy</h3>
 
@@ -23,7 +22,7 @@
 
 ---
 
-## 🌷 A Little About Me
+## A Little About Me
 
 - 🎓 Pursuing **Master's of Science** (Focus-Finance,Business Intelligence,Product management) at **IIIT Lucknow**.
 - 📊 Interested in Data Analytics, Business Intelligence and Economics.
