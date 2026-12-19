@@ -7,7 +7,7 @@
 <h3 align="center">Data Analytics • Economics • Business Strategy</h3>
 
 <p align="center">
-  <i>Making sense of numbers, one insight at a time.</i>
+  <i>Making sense of everything, one insight at a time.</i>
 </p>
 
 <p align="center">
@@ -25,8 +25,7 @@
 
 ## 🌷 A Little About Me
 
-- 🎓 Pursuing **M.Sc. Economics & Management** at **IIIT Lucknow**.
-- 🎓 Bachelor of Science from **Chandigarh University**.
+- 🎓 Pursuing **Master's of Science** (Focus-Finance,Business Intelligence,Product management) at **IIIT Lucknow**.
 - 📊 Interested in Data Analytics, Business Intelligence and Economics.
 - 🌱 Currently exploring Python, SQL and business analytics.
 - 💡 Passionate about turning data into meaningful business insights.
